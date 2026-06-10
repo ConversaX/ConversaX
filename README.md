@@ -13,9 +13,20 @@
 
 ## About
 
-I build end-to-end automation systems for sales, logistics and lead generation — integrating AI models, messaging APIs and databases into production-ready pipelines.
+I build AI-powered systems for logistics,
+operations and risk management.
 
-Currently contributing to open source documentation and i18n as a way to give back to the tools I use daily.
+My focus is transforming operational
+problems into production-ready products
+using FastAPI, Docker, PostgreSQL, APIs,
+automation and modern AI models.
+
+Recent projects include:
+
+• Last-Mile Risk Predictor
+• AI Receipt Fraud Detection
+• Operational Auditing Systems
+• Logistics Intelligence Platforms
 
 ---
 
@@ -54,9 +65,14 @@ Currently contributing to open source documentation and i18n as a way to give ba
 ## What I build
 
 ```
-Lead capture → AI qualification → WhatsApp automation → CRM sync
-Affiliate scraping → AI curation → SEO articles → WordPress publish
-PUDO events → n8n orchestration → AI classification → Slack alerts
+Risk Intelligence Platforms
+Fraud Detection Systems
+Operational Auditing
+Decision Support Systems
+Real-Time Monitoring
+AI-Powered Workflows
+Logistics Analytics
+API Integrations
 ```
 
 ---
